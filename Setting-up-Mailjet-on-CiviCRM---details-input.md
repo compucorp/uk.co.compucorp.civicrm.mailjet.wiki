@@ -1,8 +1,8 @@
 **MAILJET WEBSITE**
 
-1.) go to web password manager and look for 'mailjet.com' details
+1.) Go to web password manager and look for 'mailjet.com' details
 
-2.) go to https://uk.mailjet.com and log in with relevant details
+2.) Go to https://uk.mailjet.com and log in with relevant details
 
 3.) Click My Account -> Domain DMS and SMTP setup
 
